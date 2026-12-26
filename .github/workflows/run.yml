@@ -5,5 +5,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: g++ -std=c++17 -O2 -fopenmp PDC_Matrix_Multiplication.cpp -o matmul
+      - run: g++ -std=c++17 -O2 -fopenmp main.cpp -o matmul
       - run: ./matmul
