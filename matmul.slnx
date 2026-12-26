@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="matmul/matmul.vcxproj" Id="a15ac63b-f0c9-4f15-972e-93b0b9621280" />
+</Solution>

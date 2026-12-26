@@ -1,0 +1,4 @@
+logical_processors=3
+max_openmp_threads=8
+compiler=14.2.0
+note=Record your own CPU model and operating system before submitting.
